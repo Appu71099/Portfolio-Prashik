@@ -19,7 +19,14 @@ export default function Projects() {
       github: 'https://github.com/Appu71099/Marketing-Agency.git',
       live: 'https://prashik-marketing-agency.netlify.app/'
     },
-
+    {
+      title: 'Travella',
+      description: 'AI-powered Travelling Agent that provides personalized travel recommendations and itineraries based on user preferences, leveraging machine learning algorithms for an enhanced travel planning experience.',
+      image: '/Images/Travelling_Agent.png',
+      technologies: ['Java','SpringBoot','Grok AI','Netlify','Railway', 'React' ],
+      github: 'https://github.com/Appu71099/Travelling_Agent_service/',
+      live: 'https://aitravellingagent.netlify.app/'
+    }
    
     // {
     //   title: 'Project Three',
