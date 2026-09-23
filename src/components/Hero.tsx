@@ -46,7 +46,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.3 }}
         >
-          A Full Stack Developer with over 3 years of experience in Angular, React, Spring Boot (Java), and DevOps tools. I specialize in building scalable, high-performance applications and am currently working on banking and payment solutions.
+          A Full Stack Developer with over 3+ years of experience in Angular, React, Spring Boot (Java), and DevOps tools. I specialize in building scalable, high-performance applications and am currently working on banking and payment solutions.
         </motion.p>
 
         {/* Animated Technologies */}
